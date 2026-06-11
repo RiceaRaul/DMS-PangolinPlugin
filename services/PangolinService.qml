@@ -430,6 +430,12 @@ Singleton {
             return;
         }
 
+        // CLI may print non-JSON preamble (e.g. "A new version is available")
+        // before the JSON payload; skip ahead to the first brace/bracket.
+        var jsonStart = trimmed.search(/[{\[]/);
+        if (jsonStart > 0)
+            trimmed = trimmed.substring(jsonStart);
+
         // Try JSON parse
         var data = null;
         try {
