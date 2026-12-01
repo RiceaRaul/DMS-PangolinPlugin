@@ -1,6 +1,7 @@
 import QtQuick
 import qs.Common
 import qs.Widgets
+import qs.DCommon.Widgets
 import "../services" as Services
 
 Column {
@@ -8,7 +9,7 @@ Column {
     spacing: Theme.spacingM
     width: parent ? parent.width : 0
 
-    DankIcon {
+    DIcon {
         anchors.horizontalCenter: parent.horizontalCenter
         name: "lock"
         size: 36

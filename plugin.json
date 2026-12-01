@@ -3,6 +3,7 @@
   "name": "Pangolin Widget",
   "description": "Pangolin VPN status, control, and peer monitor (CLI-backed)",
   "version": "1.0.0",
+  "requires_dms": ">=2.0.0",
   "author": "Ricea Ion Raul",
   "icon": "vpn_lock",
   "type": "widget",

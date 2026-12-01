@@ -4,6 +4,7 @@ import qs.Common
 import qs.Widgets
 import qs.Modules.Plugins
 import qs.Services
+import qs.DCommon.Widgets
 import "." as Local
 import "../services" as Services
 
@@ -119,7 +120,7 @@ PopoutComponent {
             z: -1
         }
 
-        DankFlickable {
+        DFlickable {
             id: scroll
             anchors.fill: parent
             contentWidth: width
@@ -153,7 +154,7 @@ PopoutComponent {
                         color: Theme.surfaceContainerHighest
                         border.color: Qt.rgba(Theme.outline.r, Theme.outline.g, Theme.outline.b, 0.5)
                         border.width: 1
-                        DankIcon {
+                        DIcon {
                             anchors.centerIn: parent
                             name: "vpn_lock"
                             size: 22
@@ -195,7 +196,7 @@ PopoutComponent {
 
                         Row {
                             spacing: 4
-                            DankIcon {
+                            DIcon {
                                 anchors.verticalCenter: parent.verticalCenter
                                 name: "folder"
                                 size: 12
@@ -417,7 +418,7 @@ PopoutComponent {
                                     anchors.rightMargin: Theme.spacingM
                                     spacing: Theme.spacingS
 
-                                    DankIcon {
+                                    DIcon {
                                         Layout.alignment: Qt.AlignVCenter
                                         name: modelData.icon
                                         size: 16
@@ -498,7 +499,7 @@ PopoutComponent {
                                 color: Theme.surfaceContainerHighest
                                 border.color: Qt.rgba(Theme.outline.r, Theme.outline.g, Theme.outline.b, 0.5)
                                 border.width: 1
-                                DankIcon {
+                                DIcon {
                                     anchors.centerIn: parent
                                     name: modelData.isRelay ? "hub" : "computer"
                                     size: 18
@@ -598,7 +599,7 @@ PopoutComponent {
                         font.letterSpacing: 0.6
                         color: Theme.surfaceVariantText
                     }
-                    DankIcon {
+                    DIcon {
                         anchors.right: parent.right
                         anchors.verticalCenter: parent.verticalCenter
                         name: root.routesExpanded ? "expand_more" : "expand_less"
@@ -633,7 +634,7 @@ PopoutComponent {
                                 anchors.rightMargin: Theme.spacingS
                                 spacing: Theme.spacingS
 
-                                DankIcon {
+                                DIcon {
                                     Layout.alignment: Qt.AlignVCenter
                                     name: "alt_route"
                                     size: 14
@@ -684,7 +685,7 @@ PopoutComponent {
                     anchors.left: parent.left
                     anchors.verticalCenter: parent.verticalCenter
                     spacing: 4
-                    DankIcon {
+                    DIcon {
                         anchors.verticalCenter: parent.verticalCenter
                         name: "smart_toy"
                         size: 12
@@ -708,7 +709,7 @@ PopoutComponent {
                         height: 28
                         radius: 14
                         color: settingsArea.containsMouse ? Theme.surfaceContainerHigh : "transparent"
-                        DankIcon {
+                        DIcon {
                             anchors.centerIn: parent
                             name: "settings"
                             size: 14
